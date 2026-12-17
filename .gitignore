@@ -1,0 +1,12 @@
+/valley
+/units/
+/data/
+pas/*.OBJ
+pas/*.ppu
+pas/*.o
+*.ppu
+*.o
+link*.res
+hival.dat
+__pycache__/
+*.pyc
